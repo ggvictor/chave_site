@@ -1,0 +1,41 @@
+.container{
+    background-color: #111;
+    border-top:1px solid #ccc;
+    color:white;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 20px;
+    
+}
+.container p{
+    margin-top:20px;
+}
+.yellow{
+    color:#f5c400;
+}
+.footer_logo{
+    display:flex;
+    gap: 10px;
+}
+.key{
+    font-size: 30px;
+    margin-top: 15px;
+    color:#f5c400;
+}
+.icons{
+    display:flex;
+    color:#f5c400;
+    cursor:pointer;
+    margin-top: 20px;
+    margin-left:50px;
+    gap:35px;
+
+}
+
+.insta, .face, .zap{
+    font-size:20px;
+    transition:.8s;
+}
+.insta:hover, .face:hover, .zap:hover{
+    font-size:40px;
+}
